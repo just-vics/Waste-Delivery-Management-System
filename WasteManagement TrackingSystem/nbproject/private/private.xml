@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/Java/Database/WasteManagement%20TrackingSystem/src/wastemanagement/trackingsystem/WasteManagementTrackingSystem.java</file>
+            <file>file:/D:/Java/Database/WasteManagement%20TrackingSystem/src/CoreClasses/Collector.java</file>
+            <file>file:/D:/Java/Database/WasteManagement%20TrackingSystem/src/Exceptions/PersonalException.java</file>
+            <file>file:/D:/Java/Database/WasteManagement%20TrackingSystem/src/MANAGESQL/CollectorManagerSQL.java</file>
+            <file>file:/D:/Java/Database/WasteManagement%20TrackingSystem/src/Manager/CollectorManager.java</file>
+            <file>file:/D:/Java/Database/WasteManagement%20TrackingSystem/src/Manager/ITEMANAGER.java</file>
+            <file>file:/D:/Java/Database/WasteManagement%20TrackingSystem/src/Manager/WasteCalculatorManager.java</file>
+            <file>file:/D:/Java/Database/WasteManagement%20TrackingSystem/src/MANAGESQL/ResidentManagerSQL.java</file>
+            <file>file:/D:/Java/Database/WasteManagement%20TrackingSystem/src/MANAGESQL/ITEMANAGERSQL.java</file>
+            <file>file:/D:/Java/Database/WasteManagement%20TrackingSystem/src/Interface/WasteCalculator.java</file>
+            <file>file:/D:/Java/Database/WasteManagement%20TrackingSystem/src/CoreClasses/ITEM.java</file>
+        </group>
+    </open-files>
+</project-private>
